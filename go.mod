@@ -9,5 +9,5 @@ require (
 
 require (
 	github.com/pierrre/compare v1.6.3 // indirect
-	github.com/pierrre/pretty v0.26.9 // indirect
+	github.com/pierrre/pretty v0.27.0 // indirect
 )
